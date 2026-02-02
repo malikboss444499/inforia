@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Insights | Professional Information Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .ad-container {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 2rem 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .ad-container:hover {
+            border-color: #cbd5e1;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #1e40af, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tight gradient-text uppercase">Inforia Global</span>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#" class="hover:text-blue-600 transition">Features</a>
+                <a href="#" class="hover:text-blue-600 transition">Articles</a>
+                <a href="#" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6 text-center max-w-3xl">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-tight">
+                Quality Information for the <span class="text-blue-600">Modern World</span>
+            </h1>
+            <p class="text-lg text-slate-600 leading-relaxed mb-8">
+                Discover curated insights and essential data designed to keep you ahead in an ever-evolving digital landscape. 
+            </p>
+        </div>
+    </section>
+
+    <!-- Ad Area: Top Banner -->
+    <div class="container mx-auto px-6 max-w-5xl">
+        <div class="ad-container h-24">
+            <!-- PASTE ADSTERRA 728x90 CODE BELOW THIS LINE -->
+            <span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">Advertisement</span>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto px-6 py-12 max-w-6xl">
+        <div class="grid lg:grid-cols-3 gap-8">
+            
+            <!-- Left Content Column -->
+            <div class="lg:col-span-2 space-y-8">
+                <div class="glass-card p-8 rounded-2xl shadow-sm border border-slate-100">
+                    <h2 class="text-2xl font-bold mb-4">Latest Insights</h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Stay updated with the latest trends in technology, finance, and lifestyle. Our platform provides concise, verified information that matters to the North American audience. 
+                    </p>
+                    <div class="h-1 w-20 bg-blue-600 rounded"></div>
+                </div>
+
+                <!-- Middle Ad: In-Article Style -->
+                <div class="ad-container h-64">
+                    <!-- PASTE ADSTERRA 300x250 or Native CODE BELOW THIS LINE -->
+                    <span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">Sponsored Content</span>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-blue-600 p-6 rounded-2xl text-white">
+                        <h3 class="text-lg font-bold mb-2">Efficiency First</h3>
+                        <p class="text-blue-100 text-sm">Lightweight design ensures that our users get the content they need without the bloat.</p>
+                    </div>
+                    <div class="bg-slate-900 p-6 rounded-2xl text-white">
+                        <h3 class="text-lg font-bold mb-2">Verified Sources</h3>
+                        <p class="text-slate-400 text-sm">Every piece of information is cross-checked to ensure maximum reliability and trust.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <h3 class="font-bold text-slate-800 mb-4">Quick Links</h3>
+                    <ul class="space-y-3 text-sm text-slate-600 font-medium">
+                        <li><a href="#" class="hover:text-blue-600 transition flex items-center">→ Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-blue-600 transition flex items-center">→ Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-blue-600 transition flex items-center">→ Global Reports</a></li>
+                    </ul>
+                </div>
+
+                <!-- Vertical Ad Slot -->
+                <div class="ad-container min-h-[400px]">
+                    <!-- PASTE ADSTERRA 160x600 or 300x600 CODE BELOW THIS LINE -->
+                    <span class="text-xs uppercase tracking-widest text-slate-400 font-semibold italic">Advertisement</span>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Bottom Ad Area -->
+    <div class="container mx-auto px-6 max-w-5xl py-8">
+        <div class="ad-container h-24">
+            <!-- PASTE ADSTERRA BOTTOM BANNER CODE BELOW THIS LINE -->
+            <span class="text-xs uppercase tracking-widest text-slate-400 font-semibold">Advertisement</span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-lg font-bold gradient-text uppercase tracking-widest mb-4">Inforia Global</h2>
+            <p class="text-slate-500 text-sm max-w-md mx-auto mb-8">
+                Your trusted source for daily updates and global information. Helping you navigate the digital age with ease.
+            </p>
+            <div class="text-xs text-slate-400">
+                &copy; 2026 Inforia Global. Built for the modern web.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
